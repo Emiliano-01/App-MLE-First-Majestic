@@ -90,11 +90,7 @@ El sistema sustituye los formatos físicos en papel por un flujo digital en tiem
    ```
 
 3. **Configurar las Variables de Entorno:**
-   Copia el archivo `.env.example` y renómbralo a `.env`:
-   ```bash
-   cp .env.example .env
-   ```
-   Ingresa las credenciales de tu proyecto de Supabase en `.env`:
+   Crear un archivo `.env` local en la raíz con las variables del proyecto:
    ```env
    VITE_SUPABASE_URL=https://tu-proyecto.supabase.co
    VITE_SUPABASE_ANON_KEY=tu-anon-key-de-supabase
