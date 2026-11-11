@@ -80,8 +80,8 @@ El sistema sustituye los formatos físicos en papel por un flujo digital en tiem
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/tu-usuario/portal-minera-la-encantada.git
-   cd portal-minera-la-encantada
+   git clone https://github.com/Emiliano-01/App-MLE-First-Majestic.git
+   cd App-MLE-First-Majestic
    ```
 
 2. **Instalar dependencias:**
