@@ -1,0 +1,70 @@
+# ==============================================================================
+# .gitignore - Portal Minero La Encantada (First Majestic Silver Corp)
+# ==============================================================================
+
+# --- Dependencias y Caché de Compilación ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+tsconfig.tsbuildinfo
+.npm/
+
+# --- SEGURIDAD: Variables de Entorno y Credenciales ---
+# (NUNCA subir a GitHub; use .env.example como plantilla pública)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# --- Entorno de Desarrollo y Sistema Operativo ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Documentos Personales / Académicos (Estadías Emiliano Partida) ---
+_documentos_estadias/
+PROYECTO_DE_ESTADIAS_*.docx
+PROYECTO_ESTADIAS_*.md
+figuras_doc/
+build_chapter*.py
+apply_corrections_*.py
+insert_figures_*.py
+convert_to_md.py
+extracted_template.txt
+upload_docx_to_gdocs.py
+update_title.py
+
+# --- Presentaciones a Gerencia y Diapositivas Auxiliares ---
+_presentaciones/
+Presentacion_*.html
+Ficha_Tecnica_y_Diagrama_Portal_MLE.*
+slide*.png
+presentation.json
+page2.json
+refine_*.json
+batch_update_*.json
+test_*.json
+inspect_*.cjs
+find_tags.cjs
+run_exports.bat
+generate_pdf.py
+
+# --- Prototipos Antiguos y Archivos Obsoletos ---
+_archivo_obsoleto/
+portal-fm-prototype.html
+portal-fm.html
+portal-fm.css
+portal-fm.js
+iniciar-portal.bat
+logo-b64.js
+supabase-config.js
