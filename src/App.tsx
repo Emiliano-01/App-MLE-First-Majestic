@@ -443,7 +443,7 @@ export const App: React.FC = () => {
       {/* Sidebar escritorio */}
       <aside className="sidebar">
         <div className="brand">
-          <img className="brand-logo" src="/logo-official.png" alt="First Majestic" />
+          <img className="brand-logo" src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic" />
           <div className="brand-name">
             <strong>MINERA</strong>
             <span>LA ENCANTADA</span>
@@ -525,7 +525,7 @@ export const App: React.FC = () => {
       <main className="main">
         <header className="topbar">
           <div className="mobile-brand">
-            <img className="brand-logo mobile-logo" src="/logo-official.png" alt="FM" />
+            <img className="brand-logo mobile-logo" src={`${import.meta.env.BASE_URL}logo-official.png`} alt="FM" />
             <div className="page-heading">
               <h1>Minera La Encantada</h1>
               <p>{currentUser.department} · {currentUser.full_name}</p>

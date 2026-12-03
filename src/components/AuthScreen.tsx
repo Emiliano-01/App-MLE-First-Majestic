@@ -286,9 +286,14 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({ onLoginSuccess, showToas
   return (
     <section className="auth">
       {/* Panel Visual Izquierdo - Oficial First Majestic */}
-      <div className="auth-visual">
+      <div
+        className="auth-visual"
+        style={{
+          backgroundImage: `linear-gradient(180deg, rgba(3, 10, 42, 0.45) 0%, rgba(3, 10, 42, 0.08) 35%, rgba(3, 10, 42, 0.6) 100%), url('${import.meta.env.BASE_URL}auth-bg.png')`,
+        }}
+      >
         <div className="brand">
-          <img className="brand-logo" src="/logo-official.png" alt="First Majestic" />
+          <img className="brand-logo" src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic" />
           <div className="brand-name">
             <strong>MINERA LA ENCANTADA</strong>
             <span>SISTEMA INTEGRAL DE OPERACIONES</span>
@@ -312,7 +317,7 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({ onLoginSuccess, showToas
           {authMode === 'login' && (
             <>
               <div className="auth-card-header">
-                <img className="auth-logo" src="/logo-official.png" alt="First Majestic Silver Corp" />
+                <img className="auth-logo" src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic Silver Corp" />
                 <h2>Iniciar Sesión</h2>
                 <p>Ingresa tus credenciales institucionales para acceder al portal.</p>
               </div>
@@ -455,7 +460,7 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({ onLoginSuccess, showToas
           {authMode === 'register' && (
             <>
               <div className="auth-card-header">
-                <img className="auth-logo" src="/logo-official.png" alt="First Majestic Silver Corp" />
+                <img className="auth-logo" src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic Silver Corp" />
                 <h2>Crear Cuenta</h2>
                 <p>Ingresa tu correo y número de nómina validados por Recursos Humanos.</p>
               </div>
@@ -596,7 +601,7 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({ onLoginSuccess, showToas
           {authMode === 'recovery' && (
             <>
               <div className="auth-card-header">
-                <img className="auth-logo" src="/logo-official.png" alt="First Majestic Silver Corp" />
+                <img className="auth-logo" src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic Silver Corp" />
                 <h2>Restablecer Contraseña</h2>
                 <p>Valida tus datos institucionales para cambiar tu clave de acceso.</p>
               </div>

@@ -134,7 +134,7 @@ export const QRModal: React.FC<QRModalProps> = ({ request, onClose }) => {
               {/* Encabezado Frontal */}
               <div className="qr-card-topbar">
                 <div className="qr-brand-mini">
-                  <img src="/logo-official.png" alt="First Majestic" />
+                  <img src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic" />
                   <div>
                     <strong>MINERA LA ENCANTADA</strong>
                   </div>
@@ -201,7 +201,7 @@ export const QRModal: React.FC<QRModalProps> = ({ request, onClose }) => {
                   level="H"
                   includeMargin={true}
                   imageSettings={{
-                    src: '/logo-official.png',
+                    src: `${import.meta.env.BASE_URL}logo-official.png`,
                     x: undefined,
                     y: undefined,
                     height: 32,
@@ -251,7 +251,7 @@ export const QRModal: React.FC<QRModalProps> = ({ request, onClose }) => {
               {/* Encabezado Reverso */}
               <div className="qr-back-header">
                 <div className="qr-brand-mini">
-                  <img src="/logo-official.png" alt="First Majestic" />
+                  <img src={`${import.meta.env.BASE_URL}logo-official.png`} alt="First Majestic" />
                   <strong>DATOS DEL PASE</strong>
                 </div>
                 <span className="qr-back-folio">FOLIO #{request.id.slice(0, 8).toUpperCase()}</span>

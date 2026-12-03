@@ -91,9 +91,10 @@
       min-height: 100vh;
       padding: clamp(32px, 5vw, 64px);
       color: #fff;
-      background:
-        linear-gradient(180deg, rgba(3, 10, 42, 0.45) 0%, rgba(3, 10, 42, 0.08) 35%, rgba(3, 10, 42, 0.6) 100%),
-        url('/auth-bg.png') center / cover no-repeat;
+      background-color: #030a2a;
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
     }
 
     .brand {
